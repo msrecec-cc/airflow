@@ -75,7 +75,7 @@ class BigQueryToBigQueryOperator(BaseOperator):
         Service Account Token Creator IAM role to the directly preceding identity, with first
         account from the list granting this role to the originating account (templated).
     :param project_id: Google Cloud Project where the job is running
-    :param cancel_on_kill: Flag which indicates whether cancel the hook's job or not, when on_kill is called
+    :param cancel_on_kill: Whether to cancel the BigQuery copy job when the task is killed.
     """
 
     template_fields: Sequence[str] = (
